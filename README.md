@@ -9,7 +9,7 @@
 
 ### 🏢 Work
 
-- **Diamond ICQ**: Hong Kong–based GIA-certified diamond and jewelry wholesaler
+- **Jewel Pro Tech(Diamond ICQ)**: Hong Kong–based GIA-certified diamond and jewelry wholesaler
 - **Zairra Jewels Ltd**: Hong Kong natural and lab-grown diamond trading
 
 ### 🧰 Things I've built
