@@ -1,31 +1,44 @@
-# Hi, I'm Jay Koladiya 👋
+<h1 align="center">Hi, I'm Jay Koladiya 👋</h1>
 
-💎 I work in the **diamond and jewelry trade** in Surat, India, dealing in natural and lab-grown polished diamonds.
+<p align="center">
+  <b>Business automation for the diamond &amp; jewelry industry</b><br>
+  Surat 🇮🇳 ↔ Hong Kong 🇭🇰
+</p>
 
-
-🛠️ I build tools that automate the daily work of the business: invoicing, stock, catalogs and pricing.
+<p align="center">
+  <a href="https://jaykoladiya.github.io"><img src="https://img.shields.io/badge/Website-jaykoladiya.github.io-0b0d12?style=for-the-badge&logo=githubpages&logoColor=white" alt="Website"></a>
+  <a href="https://www.linkedin.com/in/jaykoladiya"><img src="https://img.shields.io/badge/LinkedIn-jaykoladiya-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://x.com/jaykoladiya001"><img src="https://img.shields.io/badge/X-@jaykoladiya001-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
+</p>
 
 ---
 
-### 🏢 Work
+I don't like manual work or repeated tasks. When I see one, my first thought is: **"How do I automate this?"**
 
-- **Jewel Pro Tech(Diamond ICQ)**: Hong Kong–based GIA-certified diamond and jewelry wholesaler
-- **Zairra Jewels Ltd**: Hong Kong natural and lab-grown diamond trading
+I don't trade diamonds myself. I help the people who do work faster. I look at the day-to-day process behind a diamond and jewelry business, find the steps that are slow, manual or repeated, and replace them with tools.
 
-### 🧰 Things I've built
+> **My rule: if a task repeats, it should be automated.**
+
+### 🏢 Where I work
+
+- **[Jewel Pro Tech (Diamond ICQ)](https://jewelprotech.com)**: Hong Kong–based GIA-certified diamond &amp; jewelry wholesaler and retailer. I built its website, internal tools and automation.
+- **[Zairra Jewels Ltd](https://zairrajewels.com)**: Hong Kong natural and lab-grown diamond trading. I built its website, invoicing and business tools.
+
+### 🧰 What I've automated
 
 | Project | What it does |
 |---|---|
-| 🧾 **Invoice & Memo Portal** | Makes invoices, memos and export invoices in USD/HKD for the Hong Kong companies |
-| 📄 **Proforma Invoice Portal** | Replaces a daily Excel macro workbook so invoices can be made from a phone or PC |
-| 💰 **Rap Price Calculator** | Diamond price calculator based on Rapaport pricing, for mobile and web |
-| 📬 **Daily Stock Email** | Automated daily stock list sent to clients from a live CSV |
-| 📚 **Catalog PDF Generator** | Python tool that turns an Excel stock list into a jewelry catalog PDF |
-| 📅 **Calendar → Sheets Sync** | Google Apps Script that syncs Calendar events to a Sheets tracker |
-| 🖥️ **Office Asset Portal** | Asset tracking and monthly audit, using Google Sheets as the database |
-| 🛒 **Shopline Upload Tracker** | Tracks e-commerce product uploads |
+| 🌐 **Company Websites** | Designed and built [jewelprotech.com](https://jewelprotech.com) and [zairrajewels.com](https://zairrajewels.com) |
+| 🔍 **[Diamond Certificate OCR](https://github.com/jaykoladiya/diamond-cert-ocr)** | Reads GIA, IGI, HRD and other certificates (PDFs, scans, photos) with OCR, puts the grading fields into an editable table and exports them to Excel. It also looks up GIA reports by number |
+| 🧾 **Invoice &amp; Memo Portal** | One portal for invoices, memos, export and proforma invoices in USD/HKD. It replaced a daily Excel macro workbook |
+| 🛒 **Shopline Bulk Upload &amp; Tracker** | Bulk-uploads products to the Shopline e-commerce store with Google Apps Script and tracks upload status |
+| 💎 **Rap Price Calculator** | Rapaport-based diamond pricing, on mobile and web |
+| 📬 **Daily Stock Email** | Sends clients their daily stock lists automatically from a live CSV |
+| 📚 **Catalog PDF Generator** | Turns an Excel stock list into a jewelry catalog PDF, using Python |
+| 📅 **Calendar → Sheets Sync** | Syncs Calendar events into a Sheets tracker, using Google Apps Script |
+| 🗂️ **[Office Asset Portal](https://github.com/jaykoladiya/office-asset-register)** | Tracks office assets and runs monthly audits on a Google Sheets database |
 
-### ⚙️ Tech I use
+### ⚙️ Tools I use
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
@@ -35,8 +48,6 @@
 ![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white)
 
-### 📫 Reach me
+### 🤝 Let's talk
 
-[![X](https://img.shields.io/badge/X-@jaykoladiya001-000000?style=flat&logo=x&logoColor=white)](https://x.com/jaykoladiya001)
-
-🤝 Open to working with people in the diamond, jewelry and B2B trade tech space.
+Got a process that eats hours every week? I'm open to work and collaborations on business automation, especially in diamond, jewelry and B2B trade.
