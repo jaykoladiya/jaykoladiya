@@ -1,8 +1,8 @@
 <h1 align="center">Hi, I'm Jay Koladiya 👋</h1>
 
 <p align="center">
-  <b>Business automation for the diamond &amp; jewelry industry</b><br>
-  Surat 🇮🇳 ↔ Hong Kong 🇭🇰
+  <b>Business Automation &amp; Tools Developer</b><br>
+  Surat, India 🇮🇳
 </p>
 
 <p align="center">
@@ -15,11 +15,13 @@
 
 I don't like manual work or repeated tasks. When I see one, my first thought is: **"How do I automate this?"**
 
-I don't trade diamonds myself. I help the people who do work faster. I look at the day-to-day process behind a diamond and jewelry business, find the steps that are slow, manual or repeated, and replace them with tools.
+I help businesses work faster. I look at their day-to-day process, find the steps that are slow, manual or repeated, and replace them with tools: portals, scripts, automated emails, OCR and websites.
+
+Most of my work so far has been for Hong Kong diamond and jewelry companies, an industry full of spreadsheets, paperwork and repeated tasks. The same thinking works in any business.
 
 > **My rule: if a task repeats, it should be automated.**
 
-### 🏢 Where I work
+### 🏢 Where I've worked
 
 - **[Jewel Pro Tech (Diamond ICQ)](https://jewelprotech.com)**: Hong Kong–based GIA-certified diamond &amp; jewelry wholesaler and retailer. I built its website, internal tools and automation.
 - **[Zairra Jewels Ltd](https://zairrajewels.com)**: Hong Kong natural and lab-grown diamond trading. I built its website, invoicing and business tools.
@@ -50,4 +52,4 @@ I don't trade diamonds myself. I help the people who do work faster. I look at t
 
 ### 🤝 Let's talk
 
-Got a process that eats hours every week? I'm open to work and collaborations on business automation, especially in diamond, jewelry and B2B trade.
+Got a process that eats hours every week? In any industry, I'm open to work and collaborations on business automation.
